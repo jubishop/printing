@@ -118,4 +118,4 @@ locknuts into the PLA tray, and increases the vertical spacing to 11 mm.
 The completed parts passed the user's visual inspection. Wait for the M6 bolt
 pass-through and assembled-hinge test before promoting the support correction
 to repository memory. The validated rail-fit measurement remains in
-`memory/skillmill-rail-measurement.md`.
+`memory/archive/skillmill-rail-measurement.md`.

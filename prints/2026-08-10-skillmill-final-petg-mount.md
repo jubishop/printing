@@ -102,8 +102,8 @@ interface supports the open annulus.
 
 ## Durable lesson
 
-See `memory/skillmill-rail-measurement.md` for the validated bore/liner result.
-Do not model a solid closure across a functional bore unless removal has first
-been validated in a small test coupon. For vertically stacked features, inspect
+See `memory/archive/skillmill-rail-measurement.md` for the validated bore/liner
+result. Do not model a solid closure across a functional bore unless removal has
+first been validated in a small test coupon. For vertically stacked features, inspect
 whether build-plate-only support prevents the slicer from using a clean model
 surface beneath the overhang.
