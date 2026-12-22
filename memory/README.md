@@ -15,8 +15,6 @@ do not silently substitute another search tool.
   boundaries.
 - [Usual spool-center desiccant holder](spool-desiccant-holder.md) — Jubi's
   confirmed red holder model and saved setup for repeat prints.
-- [Skillmill rail measurement](skillmill-rail-measurement.md) — the provisional
-  40 mm modeling input and physical-fit calibration rule.
 - [MakerWorld workflow](makerworld-workflow.md) — Handy-first routing and the
   complete profile preflight.
 - [Build-plate-holder PETG case](cases/2026-07-27-build-plate-holder.md) — warp,
