@@ -34,8 +34,17 @@ are delivered units. Consumption and purchases elsewhere are unknown.
 
 ## Printer check
 
-On December 22, 2026, Studio identified A1 as PLA Pure Absolute Black,
-A2 as PLA Matte Marine Blue, and both A3 and A4 as PLA Pure Pure White.
-The auxiliary external feed showed Support for PLA/PETG. Follow the
-[X2D setup](x2d-setup.md) to verify the live spools and mapping before
-each print.
+The last recorded sighting of each feed, in 2026:
+
+| Feed | Filament | Seen |
+| --- | --- | --- |
+| A1 | PETG Basic Gray, reading low | December 23 |
+| A2 | PLA Matte Marine Blue | December 22 |
+| A3 | PETG Basic White | December 23 |
+| A4 | PLA Pure Pure White | December 23, before A3 changed to PETG |
+| Auxiliary external | Support for PLA/PETG | December 22 |
+
+The gray spool has no verified backup or exact remaining weight, as the
+[December 23 emblem print](../prints/2026-12-22-rocket-league-silver-i.md)
+records. Follow the [X2D setup](x2d-setup.md) to verify the live spools
+and mapping before each print.
