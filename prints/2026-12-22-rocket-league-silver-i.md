@@ -3,8 +3,8 @@
 ## Plate 2 · Black stepped base
 
 Started December 22 at approximately 6:25 p.m. PST. Studio showed the
-X2D printing layer 1 of 90 at 6:34 p.m. PST. Completion and physical
-fit have yet to be confirmed.
+X2D printing layer 1 of 90 at 6:34 p.m. PST. Jubi confirmed the base
+finished that evening. Assembly fit has yet to be confirmed.
 
 The [Silver I project](../models/rocket-league-trophies/README.md)
 uses the original base from TheBear's [Diamond II profile
