@@ -26,9 +26,9 @@ project and geometry stay local.
 
 ## Plate 3 · White SILVER stand
 
-Started December 23 at approximately 9:32 a.m. PST. Studio showed the
-X2D homing the toolhead at layer 0 of 100, with a 10:38 a.m. estimate.
-Completion and fit remain unverified.
+Started December 23 at approximately 9:32 a.m. PST. Jubi confirmed
+the stand was done, and Studio showed all 100 layers finished.
+Assembly fit remains unverified.
 
 ### Setup and preflight
 
