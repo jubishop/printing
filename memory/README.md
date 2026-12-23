@@ -13,6 +13,8 @@ do not silently substitute another search tool.
 
 - [X2D setup](x2d-setup.md) — stable hardware capabilities and verification
   boundaries.
+- [Filament inventory](filament-inventory.md) — Bambu materials, color codes,
+  purchased quantities and the latest confirmed spool colors.
 - [Usual spool-center desiccant holder](spool-desiccant-holder.md) — Jubi's
   confirmed red holder model and saved setup for repeat prints.
 - [MakerWorld workflow](makerworld-workflow.md) — Handy-first routing and the

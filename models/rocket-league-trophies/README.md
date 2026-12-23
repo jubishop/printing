@@ -29,7 +29,7 @@ records settings only.
 The local Silver I variant retains the original plate 2 base and replaces
 the emblem and lettering. The [Silver I rank
 reference](https://rocketleague.fandom.com/wiki/File:Silver1_rank_icon.png)
-shows a hexagon with a single diagonal. The two local projects in
+shows a hexagon with a single diagonal. The three local projects in
 `.local/models/silver-i/` use the same white SILVER stem and triangular
 socket. The new socket is specific to this flat-bottomed emblem.
 
@@ -39,15 +39,21 @@ digital checks. Assembly fit remains untested.
 | Plate | Project or part | Main nozzle materials | Time |
 | --- | --- | --- | --- |
 | 1 | `Silver-I-Silver-White-X2D.3mf` | 16.89 g silver PLA Basic, 2.33 g white PLA Pure | 39m 46s |
+| 1 | `Silver-I-PETG-Gray-White-X2D.3mf` | 16.35 g gray PETG Basic, 2.34 g white PETG Basic | 42m 43s |
 | 1 | `Silver-I-Black-White-X2D.3mf` | 15.66 g black PLA Pure, 1.48 g white PLA Pure | 36m 33s |
 | 2 | Stepped base | 27.22 g black PLA Pure | 50m 40s |
 | 3 | SILVER stem | 29.92 g white PLA Pure | 1h 6m 35s |
 
-Use one project for the three plates. Both use the X2D settings above
-with manual nozzle grouping. The silver version has a flush white rim
-on layers 71–75. The black version has a raised white face on layers
-73–75. The first three layers of each part have one connected footprint,
+All three projects use manual nozzle grouping and share the same PLA
+base and stem. The silver and gray versions have a flush white rim on
+layers 71–75. The black version has a raised white face on layers 73–75.
+The first three layers of each part have one connected footprint,
 excluding the prime tower. The model needs no supports.
+
+The gray option uses two colors from the [filament inventory](../../memory/filament-inventory.md).
+Match plate 1 to PETG Basic Gray (30107) and White (30106). Plate 3 uses
+a separate white PLA Pure profile (17100). See the [plate 2 print
+record](../../prints/2026-12-22-rocket-league-silver-i.md).
 
 Follow the [print preflight](../../memory/makerworld-workflow.md) on the
 live machine. Check the physical spools against the send dialog. Studio
