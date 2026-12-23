@@ -1,7 +1,8 @@
 # 2026-12-22 — One white spool-center desiccant holder
 
-Started around 7:49 p.m. PST. The X2D downloaded the job and showed
-an active print at layer 0 of 325. Completion and fit are unverified.
+Started around 7:49 p.m. PST. On December 23, after reconnecting to the
+X2D, Studio showed this job finished at layer 325 of 325. Physical fit
+and whether the printer switched spools are unverified.
 
 ## Goal and source
 

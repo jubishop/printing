@@ -23,3 +23,27 @@ project and geometry stay local.
   had a single connected footprint.
 - Studio estimated 50m 40s and 27.22 g (9.13 m). Bed leveling, flow
   dynamics and nozzle offset calibration all showed Auto before sending.
+
+## Plate 3 · White SILVER stand
+
+Started December 23 at approximately 9:32 a.m. PST. Studio showed the
+X2D homing the toolhead at layer 0 of 100, with a 10:38 a.m. estimate.
+Completion and fit remain unverified.
+
+### Setup and preflight
+
+- Used plate 3 of the local `Silver-I-PETG-Gray-White-X2D.3mf` project.
+  Only the separate emblem uses PETG. The stand includes the lettering,
+  lower peg and upper socket in one part.
+- Studio 2.9.2.65 initially showed stale progress for the previous print.
+  After restarting, Studio showed it finished and the live camera showed
+  a clear Textured PEI plate. Both X2D nozzles showed 0.4 mm standard flow.
+- The main nozzle mapped to A3. A3 and A4 both reported PLA Pure White
+  (17100) and shared an enabled AMS backup group. The auxiliary nozzle
+  was unused.
+- The refreshed slice showed 29.92 g (10.03 m) and 1h 6m 35s. The stand
+  lay flat with a single connected footprint on each of the first three
+  layers. It used 0.20 mm layers, three walls, 15% crosshatch infill,
+  automatic brim and no supports.
+- Bed leveling, flow dynamics and nozzle offset were all Auto in the
+  send dialog. Timelapse was off.
