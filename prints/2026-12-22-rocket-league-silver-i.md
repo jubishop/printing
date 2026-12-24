@@ -50,9 +50,9 @@ Assembly fit remains unverified.
 
 ## Plate 1 · Gray and white Silver I emblem
 
-Started December 23 at approximately 11:48 a.m. PST. Studio confirmed
-the transfer and showed the X2D cooling the chamber at layer 0 of 75.
-Completion and assembly fit remain unverified.
+Started December 23 at 11:48 a.m. PST. Jubi confirmed the emblem
+finished, and Studio recorded a successful 47-minute print. All three
+parts are complete. Assembly fit remains unverified.
 
 ### Setup and preflight
 
