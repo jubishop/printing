@@ -52,9 +52,26 @@ excluding the prime tower. The model needs no supports.
 
 The gray option uses two colors from the [filament inventory](../../memory/filament-inventory.md).
 Match plate 1 to PETG Basic Gray (30107) and White (30106). Plate 3 uses
-a separate white PLA Pure profile (17100). See the [plate 2 print
+a separate white PLA Pure profile (17100). See the [three-plate print
 record](../../prints/2026-12-22-rocket-league-silver-i.md).
 
 Follow the [print preflight](../../memory/makerworld-workflow.md) on the
 live machine. Check the physical spools against the send dialog. Studio
 offered white for the silver body when no silver spool was loaded.
+
+## Silver II replacement topper
+
+Open `Silver-II-Topper-PETG-Gray-White-X2D.3mf` in the local
+`.local/models/silver-ii/` folder. The single plate contains just the
+replacement for the Silver I emblem. Reuse the black base and white
+SILVER stem. The taller diagonal sits to the left of the original short
+one, following the [Silver II rank icon](https://trackercdn.com/cdn/tracker.gg/rocket-league/ranks/s4-5.png).
+The CAD retains the smooth hexagon, triangular pin and flush white edging.
+The exported pin and shoulder matched the saved Silver I project in a
+digital fit check. Keep the model and assembled preview local.
+
+Bambu Studio 2.9.2.65 sliced this project for the X2D with a Textured PEI
+plate and two 0.4 mm standard-flow nozzles. Use PETG Basic Gray (30107)
+and White (30106) on the main nozzle when both are in its AMS. The
+[December 31 print record](../../prints/2026-12-31-rocket-league-silver-ii.md)
+includes the slice and verified assignments.
