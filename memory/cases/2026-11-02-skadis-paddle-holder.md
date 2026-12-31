@@ -1,6 +1,6 @@
 ---
 name: 2026-11-02-skadis-paddle-holder
-description: Successful SKADIS paddle holder with X2D tree supports and auxiliary support interfaces
+description: SKADIS paddle holder holds the paddle but leans forward on the board
 type: reference
 ---
 
@@ -9,12 +9,14 @@ type: reference
 PingPongMeister's [Pingpong paddle holder, profile 1850928](https://makerworld.com/en/models/1741694-pingpong-paddle-holder#profileId-1850928)
 works for the user's paddle with the supported X2D setup recorded in the
 [print log](../../prints/2026-11-02-skadis-paddle-holder.md). On 2026-11-02,
-the user confirmed the single print finished and holds their paddle. A custom
-design is unnecessary for that tested use.
+the user confirmed the single print finished and holds their paddle. They
+later reported that the holders sag forward and identified the long bars
+through the pegboard as the problem. They have no other complaints.
 
-The [configured Studio project](../../models/skadis-paddle-holder/README.md)
-is committed with attribution and its CC BY-NC-SA 4.0 license. Use it to retain
-the validated geometry and settings, then perform the live preflight again.
+The [model page](../../models/skadis-paddle-holder/README.md) distinguishes
+the original project from a shorter-hook revision for new holders and a
+slip-on spacer for existing ones. Neither fit change has been physically
+validated. Keep the original cradle and use only one fit change at a time.
 
 ## What made this a Studio job
 
@@ -31,14 +33,14 @@ The print log retains the full observed settings and preflight.
 
 ## Reusable lesson and limits
 
-- Reuse this existing model and the validated supported setup for the tested
-  paddle; recheck current hardware, materials, routing, and sliced geometry.
+- For another holder, start with the shorter hooks and repeat the live
+  preflight for current hardware, materials, routing and sliced geometry.
 - Inspect the exact profile's support state and floating hook regions. An
   auxiliary support spool being loaded does not assign it to interfaces.
   This case supports the routing guidance in [[makerworld-workflow]].
 - Budget from the final slice: this run estimated 1h 33m 52s and 23.74 g total,
   versus 9.25 g for the model alone. Supports and priming materially affect a
   small print's cost; these are estimates, not measured consumption.
-- Completion and paddle-holding function are user-confirmed. Support-removal
-  quality, pegboard fit, long-term durability, and fit for other paddles were
-  not separately established. Treat these settings as model-specific evidence.
+- Completion and paddle-holding function are user-confirmed for the original.
+  Support removal, long-term durability and fit for other paddles remain
+  unverified. Treat these settings as model-specific evidence.

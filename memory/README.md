@@ -31,8 +31,8 @@ do not silently substitute another search tool.
   same-height four-pack failure followed by a successful slower single-clip
   validation.
 - [SKÅDIS paddle-holder validation](cases/2026-11-02-skadis-paddle-holder.md) —
-  an existing model holds the user's paddle after adding supports and routing
-  dedicated interfaces in Studio.
+  the original holds the paddle but leans forward. Shorter hooks and a
+  spacer address excess clearance.
 
 ## Scope
 
