@@ -38,13 +38,15 @@ The last recorded sighting of each feed, in 2026:
 
 | Feed | Filament | Seen |
 | --- | --- | --- |
-| A1 | PETG Basic Gray, reading low | December 23 |
-| A2 | PLA Matte Marine Blue | December 22 |
-| A3 | PETG Basic White | December 23 |
+| A1 | PETG Basic Gray, reading low | December 31 |
+| A2 | PLA Matte Marine Blue | December 31 |
+| A3 | PETG Basic White | December 31 |
 | A4 | PLA Pure Pure White | December 23, before A3 changed to PETG |
-| Auxiliary external | Support for PLA/PETG | December 22 |
+| Auxiliary external | Support for PLA/PETG | December 31 |
 
-The gray spool has no verified backup or exact remaining weight, as the
-[December 23 emblem print](../prints/2026-12-22-rocket-league-silver-i.md)
-records. Follow the [X2D setup](x2d-setup.md) to verify the live spools
-and mapping before each print.
+The gray spool had no verified backup on December 23, as the
+[emblem print](../prints/2026-12-22-rocket-league-silver-i.md) records,
+and still read low with no exact remaining weight during the
+[December 31 topper print](../prints/2026-12-31-rocket-league-silver-ii.md).
+Follow the [X2D setup](x2d-setup.md) to verify the live spools and mapping
+before each print.
