@@ -1,8 +1,8 @@
 # 2027-01-01 — Three Marine Blue SKÅDIS paddle holders with shorter hooks
 
-- Status: in progress
+- Status: completed
 - Started: 2027-01-01 08:01 PST
-- Completed: not observed
+- Completion confirmed: 2027-01-01 PST, exact finish time unknown
 
 ## Goal
 
@@ -58,4 +58,8 @@ The camera showed an empty Textured PEI Plate. The AMS reported 6% humidity.
 
 Studio confirmed a single successful send. The Device page showed the
 three-holder thumbnail, 0/212 layers, a 55 °C bed target and an estimated
-finish of 10:19 PST. The final result has not been observed.
+finish of 10:19 PST.
+
+Studio later showed the three-holder job as Finished at 100%, layer 212/212.
+The saved 3MF retained all three printable copies on one plate. Physical
+fit and finish of this batch were not assessed.
