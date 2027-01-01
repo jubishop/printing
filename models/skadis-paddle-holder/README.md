@@ -43,7 +43,8 @@ seat with the tips about 2.8 mm below the slots. Each spacer notch clears
 its bar by 0.4 mm on each side throughout installation.
 
 Bambu Studio 2.9.2.65 produced these local X2D estimates at 0.2 mm, two
-walls and 15% grid infill. No print was sent for either revision.
+walls and 15% grid infill. The [first shortened holder print](../../prints/2026-12-31-skadis-paddle-holder-5p5mm-marine-blue.md)
+used Marine Blue PLA Matte.
 
 | One part | Time including startup | Total filament |
 | --- | ---: | ---: |
