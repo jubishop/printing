@@ -1,9 +1,9 @@
 # 2026-12-31 — Marine Blue SKÅDIS paddle holder with a 5.5 mm gap
 
-- Status: in progress
+- Status: completed
 - Sent: 2026-12-31 19:47 PST
 - Startup confirmed: 2026-12-31 19:48 PST
-- Completed: not observed
+- Completion confirmed: 2027-01-01 PST, exact finish time unknown
 
 ## Goal
 
@@ -55,5 +55,8 @@ The AMS reported 6% humidity.
 
 Studio confirmed one successful send. The Device page showed
 `skadis-paddle-holder-5p5mm-marine-blue-x2d` at layer 0/212 with the bed
-heating toward 55 °C and an estimated finish of 21:09 PST. Completion and
-the effect on forward lean remain unverified.
+heating toward 55 °C and an estimated finish of 21:09 PST.
+
+On 2027-01-01, Studio showed the same job finished at 100%, layer 212/212.
+Jubi said the holder came out great and requested [three more](2027-01-01-skadis-paddle-holder-5p5mm-three-marine-blue.md).
+The loaded angle was not measured.

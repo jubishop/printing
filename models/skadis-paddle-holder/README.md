@@ -2,9 +2,9 @@
 
 The [original X2D project](modified/skadis-paddle-holder-one-x2d-pla-support.3mf)
 [held the paddle](../../prints/2026-11-02-skadis-paddle-holder.md), but the
-holder leans forward on the board. Both options below reduce the free space
-around the board. Both have been checked digitally. Physical fit and loaded
-angle remain unverified.
+holder leans forward on the board. The user reported a great result with
+the [shorter hooks in Marine Blue PLA Matte](../../prints/2026-12-31-skadis-paddle-holder-5p5mm-marine-blue.md).
+The loaded angle was not measured. The spacer remains untested.
 
 ![Side sections of the two hooks and rear view of the spacer](fit.png)
 
@@ -43,13 +43,13 @@ seat with the tips about 2.8 mm below the slots. Each spacer notch clears
 its bar by 0.4 mm on each side throughout installation.
 
 Bambu Studio 2.9.2.65 produced these local X2D estimates at 0.2 mm, two
-walls and 15% grid infill. The [first shortened holder print](../../prints/2026-12-31-skadis-paddle-holder-5p5mm-marine-blue.md)
-used Marine Blue PLA Matte.
+walls and 15% grid infill.
 
-| One part | Time including startup | Total filament |
+| Plate | Time including startup | Total filament |
 | --- | ---: | ---: |
 | Spacer, PLA Matte only | 10m 23s | 2.93 g |
 | Shorter holder, PLA Matte and support interfaces | 1h 21m 47s | 24.52 g |
+| [Three shorter holders sharing one tower](../../prints/2027-01-01-skadis-paddle-holder-5p5mm-three-marine-blue.md) | 2h 18m 15s | 50.36 g |
 
 The holder slice has continuous walls across each hook joint on 25 layers.
 The object and support bodies use project filament 2 and the interfaces
@@ -122,9 +122,9 @@ needed for this small artifact. Its SHA-256 is
 ## Printing a holder
 
 1. Open the chosen holder 3MF in Studio, retaining its project settings. Verify
-   the active X2D, nozzles, Textured PEI plate, and one object on plate 1.
+   the active X2D, nozzles, Textured PEI plate and requested count on plate 1.
 2. Confirm object and support-body PLA use filament 1 for the original white
-   project or 2 for the shorter green one. Verify dedicated interfaces on
+   project or 2 for the shorter holders. Verify dedicated interfaces on
    filament 5. Slice and inspect supports, the first several layers, prime
    tower, and nozzle grouping.
 3. Map the PLA to the currently loaded main-nozzle feed and support material

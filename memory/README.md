@@ -31,8 +31,7 @@ do not silently substitute another search tool.
   same-height four-pack failure followed by a successful slower single-clip
   validation.
 - [SKÅDIS paddle-holder validation](cases/2026-11-02-skadis-paddle-holder.md) —
-  the original holds the paddle but leans forward. Shorter hooks and a
-  spacer address excess clearance.
+  use the successful 5.5 mm revision for repeats. The original leans forward.
 
 ## Scope
 

@@ -1,6 +1,6 @@
 ---
 name: 2026-11-02-skadis-paddle-holder
-description: SKADIS paddle holder holds the paddle but leans forward on the board
+description: Use the 5.5 mm SKADIS paddle holder after the original leaned forward
 type: reference
 ---
 
@@ -13,10 +13,11 @@ the user confirmed the single print finished and holds their paddle. They
 later reported that the holders sag forward and identified the long bars
 through the pegboard as the problem. They have no other complaints.
 
-The [model page](../../models/skadis-paddle-holder/README.md) distinguishes
-the original project from a shorter-hook revision for new holders and a
-slip-on spacer for existing ones. Neither fit change has been physically
-validated. Keep the original cradle and use only one fit change at a time.
+Use the [shorter-hook revision](../../models/skadis-paddle-holder/README.md)
+for new holders. On 2027-01-01 the user said the [5.5 mm Marine Blue print](../../prints/2026-12-31-skadis-paddle-holder-5p5mm-marine-blue.md)
+came out great and requested three more. The loaded angle was not measured.
+The user prefers printing new holders to adding spacers. The spacer remains
+untested and is only for the original 12 mm hooks.
 
 ## What made this a Studio job
 
