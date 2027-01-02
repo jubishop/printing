@@ -23,11 +23,12 @@ it before running `direnv allow`; search does not need it.
 
 ## Knowledge search
 
-Search covers `memory/` and `docs/`. Print records in `prints/` and model
-notes in `models/` keep their own formats and are not indexed; read them
-directly. Memory pages, including the dated cases in `memory/cases/`, follow
-the [memory format](../memory/README.md#format), and each page's `name`
-matches its filename.
+Search covers the root `README.md`, `memory/`, `docs/`, and the pages in
+`models/`. It leaves out the print records in `prints/`, whose older settings
+would outrank current guidance; each is named for its date and model, so list
+that directory to find one. Memory pages, including the dated cases in
+`memory/cases/`, follow the [memory format](../memory/README.md#format), and
+each page's `name` matches its filename.
 
 ## Checks
 
@@ -36,12 +37,13 @@ project has no application build or test suite and no `bin/check-application`,
 so `bin/check --full` runs only the foundation checks.
 
 GitHub validation is defined in [the workflow](../.github/workflows/check.yml),
-which runs `bin/check --full` on pull requests and pushes to `main`.
+which runs `bin/check --full` on pull requests and pushes to `main`, except
+those that change only Markdown.
 
 ## Runtime and toolchain versions
 
 The project has no application runtime. Foundation checks need Python 3.9 or
-later and ShellCheck; CI runs them on Ubuntu 24.04. Each committed model
+later and ShellCheck; CI runs them on `ubuntu-latest`. Each committed model
 records the CAD and slicer versions used to produce its exports in its own
 README, as the [models policy](../models/README.md#required-provenance)
 requires.

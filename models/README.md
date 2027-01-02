@@ -41,6 +41,7 @@ models/<model-slug>/
 - Do not commit generated G-code.
 - Git LFS is intentionally not enabled yet. Before adding large binary `.3mf`,
   `.stl`, `.step`, `.f3d`, or similar files, configure and verify LFS tracking
-  in the same commit.
-- There is no blanket repository license. Each artifact retains the license
-  documented beside it.
+  in the same commit, not earlier.
+- There is no blanket repository license, and one could not override an
+  upstream asset's license. Each artifact retains the license documented
+  beside it.
