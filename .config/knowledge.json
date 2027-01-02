@@ -19,6 +19,13 @@
         "/": "Printing setup, verified workflows, and dated cases. Verify current print settings before applying historical guidance."
       }
     },
+    "models": {
+      "path": "models",
+      "pattern": "**/*.md",
+      "context": {
+        "/": "The models policy, and each model's provenance, license, settings, and print recipe."
+      }
+    },
     "docs": {
       "path": "docs",
       "pattern": "**/*.md",

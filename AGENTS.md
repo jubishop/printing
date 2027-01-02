@@ -43,17 +43,17 @@ actively being iterated.
 
 Besides memory and docs, repository context lives in:
 
-- `prints/`: dated records of actual print attempts. Start from
-  `prints/TEMPLATE.md` and record observed settings and outcomes, not intended
-  settings alone.
+- `prints/`: dated records of actual print attempts, which `bin/knowledge`
+  doesn't search. Start from `prints/TEMPLATE.md` and record observed settings
+  and outcomes, not intended settings alone.
 - `models/`: stored models and profiles with provenance and licensing records.
 
 ## Print workflow
 
-- Jubi uses a Bambu Lab X2D with 0.4 mm hardened-steel nozzles, as
-  [X2D setup](memory/x2d-setup.md) records. Treat this as a hardware baseline
-  and verify the active machine, plate, nozzle, and material assignments for
-  every print, never inferring material from embedded profile provenance.
+- Jubi uses a Bambu Lab X2D with 0.4 mm hardened-steel nozzles. For every
+  print, verify the live machine, plate, nozzle, and materials as
+  [X2D setup](memory/x2d-setup.md) lists, never inferring material from
+  embedded profile provenance.
 - Prepare every print, MakerWorld URLs included, with the
   [MakerWorld workflow](memory/makerworld-workflow.md): it chooses between
   Bambu Handy and Bambu Studio and gives the exact-profile preflight.
@@ -79,6 +79,4 @@ Besides memory and docs, repository context lives in:
   paths, including any embedded in 3MF or slicer-export metadata.
 - Commit models, profiles, and slicer exports only as the
   [models policy](models/README.md) allows: a third-party one only once its
-  redistribution terms, which no repository-wide license overrides, are
-  checked and recorded, and never generated G-code. Set up Git LFS in the
-  commit that first adds a large binary model or project file, not before.
+  redistribution terms are checked and recorded, and never generated G-code.
